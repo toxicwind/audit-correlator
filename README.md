@@ -1,7 +1,7 @@
 # audit-correlator — semantic audit-log correlation engine (bge-m3)
 
 Embeds every event of ANY structured audit log (Cloudflare, GitHub, pitchfork,
-estate logs) into the bge-m3 space and correlates actor BEHAVIOR — not
+pens logs) into the bge-m3 space and correlates actor BEHAVIOR — not
 keywords. Finds: (1) events semantically kin to a flagged actor but not
 flagged (misfits), (2) the behavioral fingerprint (mean vector) per actor
 class, (3) nearest-kin chains across actors (attacker mimicking operator).
